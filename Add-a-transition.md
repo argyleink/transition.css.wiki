@@ -13,9 +13,9 @@ Goal: Have a fun easy place to test a transition and prepare for annoying librar
 1. Have a nice working demo that can be toggled in and out
 
 #### Checklist
-1. ~2 custom properties with your clip paths in them
-1. 2 keyframe animations using your custom properties
-1. name are consistent with each other and the rest of the library
+- [ ] ~2 custom properties with your clip paths in them
+- [ ] 2 keyframe animations using your custom properties
+- [ ] name are consistent with each other and the rest of the library
 
 ### Integrate into the bundle(s)
 Goal: Put all the picky named things into their picky named locations
